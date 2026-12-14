@@ -1,6 +1,111 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Friendly technology help from Simply Tech by Mo."><title>Contact | Simply Tech by Mo</title><link rel="stylesheet" href="styles.css"></head><body><header><div class="wrap nav"><a class="brand" href="index.html">Simply Tech <span>by Mo</span></a><nav>
-<a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a>
-</nav></div></header><main><section class="pagehead"><div class="wrap"><div class="eyebrow">Let's make tech easier</div><h1>How can I <span>help?</span></h1><p class="lead">Tell me a little about what you need. The free first consultation is up to 20 minutes.</p></div></section><section class="section"><div class="wrap content"><p class="note">This starter form opens an email draft addressed to the business. It does not submit to a secure booking system yet. A connected form service will be added before launch.</p>
-<form id="requestForm"><div><label for="name">Your name</label><input id="name" required></div><div><label for="email">Email address</label><input id="email" type="email" required></div><div><label for="service">What do you need help with?</label><select id="service" required><option value="">Choose a service</option><option>Computer troubleshooting</option><option>Software installation</option><option>Wi-Fi or networking basics</option><option>Printer or device setup</option><option>Beginner computer lesson</option><option>AI tools assistance</option><option>Website creation</option><option>Cybersecurity education</option><option>Computer setup or upgrade</option><option>Phone or tablet assistance</option><option>Not sure yet</option></select></div><div><label for="mode">Remote or local?</label><select id="mode"><option>Remote</option><option>Local — Grenada, Mississippi area</option><option>Not sure</option></select></div><div><label for="details">Briefly describe what you need</label><textarea id="details" required placeholder="Please don't include passwords, payment details, or other sensitive information."></textarea></div><button class="btn" type="submit">Prepare email request</button></form>
-<p class="muted">Business email: <a class="project-link" href="mailto:moniquermcclinton@gmail.com">moniquermcclinton@gmail.com</a></p></div></section></main>
-<script>document.getElementById('requestForm').addEventListener('submit',function(e){e.preventDefault();const v=id=>document.getElementById(id).value;const subject=encodeURIComponent('Simply Tech by Mo — Service Request');const body=encodeURIComponent('Name: '+v('name')+'\nEmail: '+v('email')+'\nService: '+v('service')+'\nSupport type: '+v('mode')+'\nDetails: '+v('details'));window.location.href='mailto:moniquermcclinton@gmail.com?subject='+subject+'&body='+body;});</script><footer><div class="wrap footerrow"><span>© <span id="year"></span> Simply Tech by Mo</span><span>Technology Made Simpler.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Friendly technology help from Simply Tech by Mo.">
+<title>Contact | Simply Tech by Mo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header>
+<div class="wrap nav">
+<a class="brand" href="index.html">Simply Tech <span>by Mo</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="pagehead">
+<div class="wrap">
+<div class="eyebrow">Let's make tech easier</div>
+<h1>How can I <span>help?</span></h1>
+<p class="lead">Tell me a little about what you need. The free first consultation is up to 20 minutes.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="wrap content">
+
+<p class="note">Have a technology question or need help with a project? Send me a request below. I'll follow up with you as soon as possible. Please don't include passwords or payment information.</p>
+
+<form action="https://formspree.io/f/mdezzeoo" method="POST">
+
+<div>
+<label for="name">Your name</label>
+<input id="name" name="name" type="text" required>
+</div>
+
+<div>
+<label for="email">Email address</label>
+<input id="email" name="email" type="email" required>
+</div>
+
+<div>
+<label for="service">What do you need help with?</label>
+<select id="service" name="service" required>
+<option value="">Choose a service</option>
+<option>Computer troubleshooting</option>
+<option>Software installation</option>
+<option>Wi-Fi or networking basics</option>
+<option>Printer or device setup</option>
+<option>Beginner computer lesson</option>
+<option>AI tools assistance</option>
+<option>Website creation</option>
+<option>Cybersecurity education</option>
+<option>Computer setup or upgrade</option>
+<option>Phone or tablet assistance</option>
+<option>Not sure yet</option>
+</select>
+</div>
+
+<div>
+<label for="mode">Remote or local?</label>
+<select id="mode" name="support_type">
+<option>Remote</option>
+<option>Local — Grenada, Mississippi area</option>
+<option>Not sure</option>
+</select>
+</div>
+
+<div>
+<label for="details">Briefly describe what you need</label>
+<textarea id="details" name="details" required placeholder="Tell me a little about what you need help with. Please don't include passwords or sensitive information."></textarea>
+</div>
+
+<input type="text" name="_gotcha" style="display:none">
+
+<button class="btn" type="submit">Send Request</button>
+
+</form>
+
+<p class="muted">
+Business email:
+<a class="project-link" href="mailto:moniquermcclinton@gmail.com">moniquermcclinton@gmail.com</a>
+</p>
+
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap footerrow">
+<span>© <span id="year"></span> Simply Tech by Mo</span>
+<span>Technology Made Simpler.</span>
+</div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
